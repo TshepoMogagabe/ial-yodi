@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+.cache/
+*.sqlite
+.DS_Store
+lost+found/
+*/lost+found/
